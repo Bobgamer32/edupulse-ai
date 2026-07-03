@@ -1,0 +1,9 @@
+flask==3.0.3
+pandas==2.2.2
+numpy==1.26.4
+catboost==1.2.5
+langchain==0.2.7
+langchain-community==0.2.7
+langchain-openai==0.1.7
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0

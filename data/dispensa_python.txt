@@ -1,0 +1,5 @@
+Il ciclo For in Python viene utilizzato per iterare su una sequenza (come una lista, una tupla, un dizionario, un set o una stringa). La sintassi base prevede l'uso della parola chiave 'for' seguita dal nome di una variabile temporanea, la parola chiave 'in' e la sequenza da esplorare. Ad esempio: 'for elemento in lista:'.
+
+Le Liste in Python sono collezioni di elementi ordinate e modificabili (mutabili). Si scrivono racchiudendo gli elementi tra parentesi quadre e separandoli con virgole. Esempio: mia_lista = [1, 2, 3]. Le liste consentono elementi duplicati e l'accesso avviene tramite indice numerico che parte da zero.
+
+Le Funzioni in Python si definiscono usando la parola chiave 'def', seguita dal nome della funzione e da parentesi tonde che possono contenere argomenti. Il blocco di codice interno deve essere indentato. Una funzione può restituire un valore utilizzando la parola chiave 'return'. Se non viene specificato un return, la funzione restituisce implicitamente 'None'.

@@ -1,0 +1,17 @@
+# Ambienti Virtuali Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Log temporanei di CatBoost
+catboost_info/
+# Database Vettoriale autogenerato (lo fa rigenerare a chi scarica il codice)
+models/faiss_index/
+
+# File di sistema operativo
+.DS_Store
+Thumbs.db
+
+# File di configurazione locale o chiavi (se mai ne aggiungerai)
+.env
